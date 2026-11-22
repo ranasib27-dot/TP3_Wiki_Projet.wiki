@@ -14,9 +14,8 @@
 Ce module affiche les mesures et les alertes à l'utilisateur dans une interface web ou mobile, et envoie une notification ou un e-mail quand la fumée est détectée. Les événements sont enregistrés dans une base de données.
 
 ## Composants et technologies
-- Interface web ou application mobile
-- Base de données pour l'historique des alertes
-- Envoi de notification ou d'e-mail
+ - Outil d'affichage retenu : page web simple
+- Chemin des données : message MQTT (module 2) → base de données → affichage de l'alerte
 
 ## Entrées et sorties
 - Entrées : messages MQTT du module 2
