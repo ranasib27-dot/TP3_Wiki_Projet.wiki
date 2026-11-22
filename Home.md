@@ -1,4 +1,22 @@
 # Système d'alerte IoT pour la détection de fumée
+### Fiche du projet
+| | |
+|---|---|
+| **Projet** | Système d'alerte IoT pour la détection de fumée |
+| **Domaine** | Internet des objets (IoT) |
+| **Matériel** | Capteur MQ-2, Arduino / ESP32 |
+| **Communication** | Wi-Fi, protocole MQTT |
+| **Équipe** | Sib Rana, Dadoua Douaa |
+| **Statut** | En cours |
+
+### Sommaire
+1. [Présentation](#présentation)
+2. [Objectifs](#objectifs)
+3. [Architecture du système](#architecture-du-système)
+4. [Composants principaux](#composants-principaux)
+5. [Équipe](#équipe)
+6. [Navigation](#navigation)
+7. [Carte de navigation complète](Carte-de-navigation)
 
 ## Présentation
 Ce projet consiste à concevoir un système IoT capable de détecter la fumée dans une pièce et d'envoyer une alerte (notification ou e-mail) via une plateforme connectée.
