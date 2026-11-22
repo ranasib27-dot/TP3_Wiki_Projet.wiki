@@ -25,8 +25,8 @@ Ce module détecte la fumée avec un capteur MQ-2 relié à un microcontrôleur 
 - Sorties : valeur numérique de la mesure et état « alerte / normal »
 
 ## Remarques techniques
-- Le MQ-2 a besoin d'un temps de préchauffage avant de donner des mesures stables.
-- Si on utilise un ESP32 (logique 3,3 V), il faut vérifier que le signal analogique du capteur ne dépasse pas la tension tolérée par l'entrée.
+- Seuil d'alerte : 400 (valeur analogique), à calibrer selon l'environnement.
+- Temps de préchauffage du MQ-2 : attendre quelques minutes avant les premières mesures fiables.
 
 ## Tests associés
 - [Scénarios de test](Scenarios-de-test)
