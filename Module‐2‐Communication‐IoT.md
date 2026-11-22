@@ -14,8 +14,7 @@
 Ce module transmet les mesures du microcontrôleur vers le serveur via Wi-Fi, avec le protocole MQTT : le microcontrôleur publie les mesures et le serveur s'abonne pour les recevoir.
 
 ## Composants et technologies
-- Wi-Fi (ESP32 ou module Wi-Fi)
-- Protocole MQTT et broker (par exemple Mosquitto)
+- Broker : Mosquitto, port 1883
 
 ## Entrées et sorties
 - Entrées : mesure et état d'alerte du module 1
